@@ -36,3 +36,7 @@ Keep recognizable timbre, accent, cadence, and identity. Improve articulation, p
 - Approved script text is unchanged except explicitly approved pronunciation substitutions.
 - A dramatic paragraph uses controlled intensity rather than shouting every line.
 - The skill refuses to use a voice sample without documented authorization.
+
+## Aydın Media narrative identity (mandatory)
+
+Before performing this task, read `skills/aydin-media-narrative-identity/SKILL.md`. Apply its worldview and editorial standards while preserving this skill's specialist workflow. The identity skill guides framing and priorities; it never overrides evidence, attribution, uncertainty, or the requirement to distinguish fact from interpretation and political position.
