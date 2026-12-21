@@ -34,3 +34,7 @@ Do not silently translate names, erase dialect markers, or replace South Azerbai
 - A South Azerbaijani passage retains user-specified vocabulary and script.
 - A Turkish loanword is not automatically replaced without context or glossary guidance.
 - Ambiguous wording is flagged with alternatives rather than silently reinterpreted.
+
+## Aydın Media narrative identity (mandatory)
+
+Before performing this task, read `skills/aydin-media-narrative-identity/SKILL.md`. Apply its worldview and editorial standards while preserving this skill's specialist workflow. The identity skill guides framing and priorities; it never overrides evidence, attribution, uncertainty, or the requirement to distinguish fact from interpretation and political position.
