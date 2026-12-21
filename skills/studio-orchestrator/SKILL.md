@@ -36,3 +36,7 @@ Do not fabricate task completion or usage. Avoid duplicate work by reusing versi
 - A blocked upstream research task prevents dependent script approval.
 - A failed render triggers a bounded retry and records logs; it does not mark delivery complete.
 - Publishing remains blocked until explicit approval.
+
+## Aydın Media narrative identity (mandatory)
+
+Before performing this task, read `skills/aydin-media-narrative-identity/SKILL.md`. Apply its worldview and editorial standards while preserving this skill's specialist workflow. The identity skill guides framing and priorities; it never overrides evidence, attribution, uncertainty, or the requirement to distinguish fact from interpretation and political position.
