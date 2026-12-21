@@ -3,7 +3,18 @@
 ## Design goals
 A local-first, provider-neutral production system. Use open-source tools where practical; use hosted models only when quality, speed, or hardware constraints justify them. Skills are task contracts, not autonomous permissions.
 
-## Pipeline
+## Two layers of agents
+### Production layer
+Research Agent, Fact Checker, Azerbaijani Writer, Script Writer, Aydin Voice Director, Pronunciation Engine, Podcast Producer, Video Editor Agent, Shorts & Reels Maker, Thumbnail Designer, YouTube SEO, Quality Controller, Social Media Manager, and Studio Orchestrator.
+
+### Enablement layer
+- Claude Skills Integrator packages and validates the canonical skill library for Claude-compatible use.
+- Workflow Automation Engineer implements n8n workflows, retries, approvals, and observability.
+- Local Tools & Runtime Engineer provisions and benchmarks the workstation toolchain.
+- Aydin Voice Engine Engineer evaluates and integrates authorized speech engines for Voice B.
+- Pilot Production Agent runs a bounded end-to-end production and measures actual quality, time, and cost.
+
+## Production pipeline
 1. Studio Orchestrator receives a brief and creates a project manifest.
 2. Research Agent gathers primary and secondary sources.
 3. Fact Checker audits claims and evidence.
@@ -16,6 +27,14 @@ A local-first, provider-neutral production system. Use open-source tools where p
 10. Thumbnail Designer and YouTube SEO prepare platform assets and metadata.
 11. Quality Controller runs editorial, factual, audio, video, accessibility, and rights checks.
 12. Social Media Manager prepares platform-specific packages; publishing requires explicit human approval.
+
+## Enablement sequence
+1. Inventory hardware and validate the toolchain.
+2. Validate the skill library for the target Claude environment.
+3. Implement n8n automation with mock data and approval gates.
+4. Benchmark voice engines using an approved sample and South Azerbaijani test corpus.
+5. Run one pilot production; measure actual token/API/compute costs and human interventions.
+6. Only then expand automation and production volume.
 
 ## Core contracts
 - Every project has a unique project_id, brief, target audience, language/locale, format, deadline, rights notes, and approval state.
