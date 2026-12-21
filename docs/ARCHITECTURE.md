@@ -3,6 +3,11 @@
 ## Design goals
 A local-first, provider-neutral production system. Use open-source tools where practical; use hosted models only when quality, speed, or hardware constraints justify them. Skills are task contracts, not autonomous permissions.
 
+## Canonical editorial layer
+The skill `skills/aydin-media-narrative-identity/SKILL.md` is the canonical worldview and editorial-method reference. All production and enablement skills must consult it. It governs intellectual framing, topic priorities, and narrative principles; it does not override specialist evidence standards, safety controls, source attribution, or human approvals.
+
+Its central orientation connects past, present, and future; examines national identity and historical memory, South Azerbaijan's national question, class and material conditions, constitutional-democratic inheritance, strategic autonomy, language as social/economic power, and nation-building capacity. The worldview is left-oriented in social/class analysis and national in its approach to identity and political rights. Claims about social composition, historical continuity, and structural conflict remain researchable propositions, not assumed facts.
+
 ## Two layers of agents
 ### Production layer
 Research Agent, Fact Checker, Azerbaijani Writer, Script Writer, Aydin Voice Director, Pronunciation Engine, Podcast Producer, Video Editor Agent, Shorts & Reels Maker, Thumbnail Designer, YouTube SEO, Quality Controller, Social Media Manager, and Studio Orchestrator.
