@@ -7,60 +7,63 @@ defaults:
   local_first: true
   publishing_requires_approval: true
 skills:
+  - id: aydin-media-narrative-identity
+    path: skills/aydin-media-narrative-identity/SKILL.md
+    depends_on: []
   - id: research-agent
     path: skills/research-agent/SKILL.md
-    depends_on: []
+    depends_on: [aydin-media-narrative-identity]
   - id: fact-checker
     path: skills/fact-checker/SKILL.md
-    depends_on: [research-agent]
+    depends_on: [aydin-media-narrative-identity, research-agent]
   - id: azerbaijani-writer
     path: skills/azerbaijani-writer/SKILL.md
-    depends_on: []
+    depends_on: [aydin-media-narrative-identity]
   - id: script-writer
     path: skills/script-writer/SKILL.md
-    depends_on: [research-agent, fact-checker, azerbaijani-writer]
+    depends_on: [aydin-media-narrative-identity, research-agent, fact-checker, azerbaijani-writer]
   - id: aydin-voice-director
     path: skills/aydin-voice-director/SKILL.md
-    depends_on: [script-writer, pronunciation-engine]
+    depends_on: [aydin-media-narrative-identity, script-writer, pronunciation-engine]
   - id: pronunciation-engine
     path: skills/pronunciation-engine/SKILL.md
-    depends_on: [azerbaijani-writer]
+    depends_on: [aydin-media-narrative-identity, azerbaijani-writer]
   - id: podcast-producer
     path: skills/podcast-producer/SKILL.md
-    depends_on: [aydin-voice-director, pronunciation-engine]
+    depends_on: [aydin-media-narrative-identity, aydin-voice-director, pronunciation-engine]
   - id: video-editor-agent
     path: skills/video-editor-agent/SKILL.md
-    depends_on: [script-writer, podcast-producer]
+    depends_on: [aydin-media-narrative-identity, script-writer, podcast-producer]
   - id: shorts-reels-maker
     path: skills/shorts-reels-maker/SKILL.md
-    depends_on: [video-editor-agent, fact-checker]
+    depends_on: [aydin-media-narrative-identity, video-editor-agent, fact-checker]
   - id: thumbnail-designer
     path: skills/thumbnail-designer/SKILL.md
-    depends_on: [script-writer]
+    depends_on: [aydin-media-narrative-identity, script-writer]
   - id: youtube-seo
     path: skills/youtube-seo/SKILL.md
-    depends_on: [script-writer, shorts-reels-maker]
+    depends_on: [aydin-media-narrative-identity, script-writer, shorts-reels-maker]
   - id: quality-controller
     path: skills/quality-controller/SKILL.md
-    depends_on: [fact-checker, azerbaijani-writer, podcast-producer, video-editor-agent]
+    depends_on: [aydin-media-narrative-identity, fact-checker, azerbaijani-writer, podcast-producer, video-editor-agent]
   - id: social-media-manager
     path: skills/social-media-manager/SKILL.md
-    depends_on: [youtube-seo, thumbnail-designer, quality-controller]
+    depends_on: [aydin-media-narrative-identity, youtube-seo, thumbnail-designer, quality-controller]
   - id: studio-orchestrator
     path: skills/studio-orchestrator/SKILL.md
-    depends_on: [research-agent, fact-checker, azerbaijani-writer, script-writer, aydin-voice-director, pronunciation-engine, podcast-producer, video-editor-agent, shorts-reels-maker, thumbnail-designer, youtube-seo, quality-controller, social-media-manager]
+    depends_on: [aydin-media-narrative-identity, research-agent, fact-checker, azerbaijani-writer, script-writer, aydin-voice-director, pronunciation-engine, podcast-producer, video-editor-agent, shorts-reels-maker, thumbnail-designer, youtube-seo, quality-controller, social-media-manager]
   - id: claude-skills-integrator
     path: skills/claude-skills-integrator/SKILL.md
-    depends_on: [studio-orchestrator]
+    depends_on: [studio-orchestrator, aydin-media-narrative-identity]
   - id: workflow-automation-engineer
     path: skills/workflow-automation-engineer/SKILL.md
-    depends_on: [studio-orchestrator]
+    depends_on: [studio-orchestrator, aydin-media-narrative-identity]
   - id: local-tools-runtime-engineer
     path: skills/local-tools-runtime-engineer/SKILL.md
-    depends_on: [studio-orchestrator]
+    depends_on: [studio-orchestrator, aydin-media-narrative-identity]
   - id: aydin-voice-engine-engineer
     path: skills/aydin-voice-engine-engineer/SKILL.md
-    depends_on: [local-tools-runtime-engineer, pronunciation-engine, aydin-voice-director]
+    depends_on: [local-tools-runtime-engineer, pronunciation-engine, aydin-voice-director, aydin-media-narrative-identity]
   - id: pilot-production-agent
     path: skills/pilot-production-agent/SKILL.md
-    depends_on: [studio-orchestrator, workflow-automation-engineer, local-tools-runtime-engineer, aydin-voice-engine-engineer]
+    depends_on: [studio-orchestrator, workflow-automation-engineer, local-tools-runtime-engineer, aydin-voice-engine-engineer, aydin-media-narrative-identity]
