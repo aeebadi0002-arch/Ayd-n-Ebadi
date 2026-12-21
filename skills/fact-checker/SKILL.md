@@ -36,3 +36,7 @@ A citation is not proof unless it supports the claim. Do not turn absence of evi
 - A quote with omitted qualifying words is flagged as contextually misleading.
 - A claim supported only by a partisan secondary source is qualified and sent for corroboration.
 - A disputed interpretation is attributed rather than presented as settled fact.
+
+## Aydın Media narrative identity (mandatory)
+
+Before performing this task, read `skills/aydin-media-narrative-identity/SKILL.md`. Apply its worldview and editorial standards while preserving this skill's specialist workflow. The identity skill guides framing and priorities; it never overrides evidence, attribution, uncertainty, or the requirement to distinguish fact from interpretation and political position.
