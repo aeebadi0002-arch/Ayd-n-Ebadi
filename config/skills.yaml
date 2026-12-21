@@ -49,3 +49,18 @@ skills:
   - id: studio-orchestrator
     path: skills/studio-orchestrator/SKILL.md
     depends_on: [research-agent, fact-checker, azerbaijani-writer, script-writer, aydin-voice-director, pronunciation-engine, podcast-producer, video-editor-agent, shorts-reels-maker, thumbnail-designer, youtube-seo, quality-controller, social-media-manager]
+  - id: claude-skills-integrator
+    path: skills/claude-skills-integrator/SKILL.md
+    depends_on: [studio-orchestrator]
+  - id: workflow-automation-engineer
+    path: skills/workflow-automation-engineer/SKILL.md
+    depends_on: [studio-orchestrator]
+  - id: local-tools-runtime-engineer
+    path: skills/local-tools-runtime-engineer/SKILL.md
+    depends_on: [studio-orchestrator]
+  - id: aydin-voice-engine-engineer
+    path: skills/aydin-voice-engine-engineer/SKILL.md
+    depends_on: [local-tools-runtime-engineer, pronunciation-engine, aydin-voice-director]
+  - id: pilot-production-agent
+    path: skills/pilot-production-agent/SKILL.md
+    depends_on: [studio-orchestrator, workflow-automation-engineer, local-tools-runtime-engineer, aydin-voice-engine-engineer]
