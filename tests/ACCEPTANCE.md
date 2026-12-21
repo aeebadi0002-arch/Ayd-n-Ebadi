@@ -2,6 +2,13 @@
 
 These are test specifications. They have not been executed merely by adding this document.
 
+## Narrative identity integration
+- The narrative identity skill exists at the registry path and is referenced by all production skills in the dependency graph.
+- A research task examines history, national identity, class, geography, institutions, and material conditions where relevant without assuming conclusions.
+- A script distinguishes Aydın Media's editorial worldview from factual findings and does not force evidence to support a preferred political position.
+- A selected third-party text is not falsely attributed to Aydın Media's author; editorial endorsement or reference status is labelled when needed.
+- A claim about movement class composition or historical continuity is treated as a researchable proposition and sourced.
+
 ## Research and fact checking
 - Given a disputed historical claim, Research Agent returns at least two independent sources where available, identifies primary sources, and records publication/access dates.
 - Fact Checker flags unsupported claims, quote mismatches, chronology conflicts, and source dependence; it never labels an inference as a verified fact.
