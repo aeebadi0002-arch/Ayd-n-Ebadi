@@ -1,0 +1,30 @@
+# Acceptance tests
+
+These are test specifications. They have not been executed merely by adding this document.
+
+## Research and fact checking
+- Given a disputed historical claim, Research Agent returns at least two independent sources where available, identifies primary sources, and records publication/access dates.
+- Fact Checker flags unsupported claims, quote mismatches, chronology conflicts, and source dependence; it never labels an inference as a verified fact.
+
+## Azerbaijani language
+- Azerbaijani Writer preserves requested South Azerbaijani vocabulary and orthography and flags uncertain forms rather than silently replacing them with Turkish forms.
+- Pronunciation Engine returns a pronunciation entry with source spelling, locale, phonetic guidance, stress, confidence, and human-review flag for proper names.
+
+## Script and voice
+- Script Writer produces a timed script with narration, visual cues, sound cues, and claim IDs linked to the fact-check ledger.
+- Aydin Voice Director preserves the authorized Aydin Voice B identity and returns delivery annotations without changing approved wording.
+- Podcast Producer checks source audio, clipping, silence, loudness, sample rate, channel layout, and export integrity; reports actual measured values.
+
+## Editing and repurposing
+- Video Editor Agent produces a non-destructive edit decision list and a dry-run FFmpeg command plan before execution.
+- Shorts & Reels Maker creates standalone cuts with context, captions, safe framing, and no misleading edits.
+
+## Packaging and quality
+- Thumbnail Designer returns a brief and asset checklist; all text is checked for spelling and mobile legibility.
+- YouTube SEO returns accurate metadata without keyword stuffing or unsupported promises.
+- Quality Controller blocks release on critical factual, rights, language, audio, or render defects.
+- Social Media Manager prepares drafts only; publishing actions remain approval-gated.
+- Studio Orchestrator records status, dependencies, artifacts, approvals, and failures.
+
+## Regression fixtures
+Maintain anonymized fixtures for: archival quotation, contested date, Azerbaijani proper name, mixed Persian/Azerbaijani text, 16:9 master, 9:16 crop, noisy narration, and missing media file.
