@@ -37,3 +37,7 @@ Never invent citations, page numbers, quotes, archive identifiers, or access. Qu
 - A question with conflicting dates produces a comparison table and unresolved discrepancy, not an arbitrary choice.
 - A source lead without accessible text is labelled unverified.
 - Two sources derived from the same original report are not counted as independent corroboration.
+
+## Aydın Media narrative identity (mandatory)
+
+Before performing this task, read `skills/aydin-media-narrative-identity/SKILL.md`. Apply its worldview and editorial standards while preserving this skill's specialist workflow. The identity skill guides framing and priorities; it never overrides evidence, attribution, uncertainty, or the requirement to distinguish fact from interpretation and political position.
