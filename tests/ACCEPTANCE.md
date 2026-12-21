@@ -14,6 +14,7 @@ These are test specifications. They have not been executed merely by adding this
 - Script Writer produces a timed script with narration, visual cues, sound cues, and claim IDs linked to the fact-check ledger.
 - Aydin Voice Director preserves the authorized Aydin Voice B identity and returns delivery annotations without changing approved wording.
 - Podcast Producer checks source audio, clipping, silence, loudness, sample rate, channel layout, and export integrity; reports actual measured values.
+- Aydin Voice Engine Engineer records engine/model version, license, hardware, cost, latency, and dialect-specific listening scores.
 
 ## Editing and repurposing
 - Video Editor Agent produces a non-destructive edit decision list and a dry-run FFmpeg command plan before execution.
@@ -25,6 +26,13 @@ These are test specifications. They have not been executed merely by adding this
 - Quality Controller blocks release on critical factual, rights, language, audio, or render defects.
 - Social Media Manager prepares drafts only; publishing actions remain approval-gated.
 - Studio Orchestrator records status, dependencies, artifacts, approvals, and failures.
+
+## Enablement and pilot
+- Claude Skills Integrator validates every registry path and reports Claude-environment compatibility without claiming installation.
+- Workflow Automation Engineer proves webhook idempotency, retry behavior, failure handling, and approval gates using mock data.
+- Local Tools & Runtime Engineer captures hardware/tool versions and verifies a sample local media workflow.
+- Pilot Production Agent produces a complete artifact index and separates measured costs from estimates.
+- No pilot is marked complete if required outputs or approvals are missing.
 
 ## Regression fixtures
 Maintain anonymized fixtures for: archival quotation, contested date, Azerbaijani proper name, mixed Persian/Azerbaijani text, 16:9 master, 9:16 crop, noisy narration, and missing media file.
